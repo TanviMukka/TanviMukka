@@ -40,13 +40,11 @@
 <h2 align="center"><img src="assets/toolkit.png" alt="03 / Toolkit" width="380"></h2>
 
 <table align="center">
-<tr><td><b>Languages</b></td><td>Python · Java · JavaScript · C</td></tr>
-<tr><td><b>Web</b></td><td>HTML · CSS · React · Vite · p5.js</td></tr>
-<tr><td><b>Backend &amp; APIs</b></td><td>Flask · Gemini API · DummyJSON API</td></tr>
-<tr><td><b>Tools</b></td><td>Git · GitHub · GitHub Actions</td></tr>
+<tr><td><b>Used in projects</b></td><td>Python · JavaScript · HTML · CSS<br>React · Vite · Flask<br>Gemini API · DummyJSON API<br>Git · GitHub · GitHub Actions</td></tr>
+<tr><td><b>Tried out</b></td><td>Java · C · p5.js</td></tr>
 </table>
 
-<p align="center"><sub>Still learning; some of these I've only experimented with.</sub></p>
+<p align="center"><sub>Still learning across all of these.</sub></p>
 
 <h2 align="center"><img src="assets/next.png" alt="04 / Next" width="380"></h2>
 
@@ -56,7 +54,3 @@
 <p align="center"><sub>longer term: forward-deployed engineering</sub></p>
 
 <p align="center"><sub>outside the code: reading · photography · music · long walks</sub></p>
-
----
-
-<p align="center"><code>case status: open</code></p>
